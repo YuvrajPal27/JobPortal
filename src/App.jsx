@@ -5,6 +5,11 @@ import Onborading from "./pages/Onborading";
 import Job from "./pages/JobPage";
 import JobListing from "./pages/JobListing";
 import JobPage from "./pages/JobPage";
+import PostJob from "./pages/PostJob";
+import { Save } from "lucide-react";
+import SaveJob from "./pages/SavedJob";
+import MyJobs from "./pages/MyJobs";
+import SavedJob from "./pages/SavedJob";
 
 const router = createBrowserRouter([
   {
@@ -19,24 +24,24 @@ const router = createBrowserRouter([
         element: <Onborading />
       },
       {
-        path: "/job",
+        path: "/jobs",
+        element: <JobListing />
+      },
+      {
+        path: "/job/:id",
         element: <JobPage />
       },
       {
-        path: "/joblisting",
-        element: <JobListing />
+        path: "/post-job",
+        element: <PostJob />
       },
       {
-        path: "/joblisting",
-        element: <JobListing />
+        path: "/saved-job",
+        element: <SavedJob />
       },
       {
-        path: "/joblisting",
-        element: <JobListing />
-      },
-      {
-        path: "/joblisting",
-        element: <JobListing />
+        path: "/my-jobs",
+        element: <MyJobs />
       },
     ]
 
